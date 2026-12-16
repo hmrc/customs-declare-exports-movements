@@ -2,8 +2,8 @@ import sbt._
 
 object Dependencies {
 
-  val bootstrapPlayVersion = "10.8.0"
-  val hmrcMongoVersion = "2.14.0"
+  val bootstrapPlayVersion = "10.10.0"
+  val hmrcMongoVersion = "2.15.0"
   val jacksonVersion = "2.22.2"
 
   val compile: Seq[ModuleID] = List(
